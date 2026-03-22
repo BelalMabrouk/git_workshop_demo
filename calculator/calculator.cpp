@@ -6,8 +6,10 @@ int main() {
 		z = x + y;
 		int m = x * y;
 		int k = x / y;
+		int b = x - y;
 		cout << "the summition is equal " << z<<endl;
-		cout << "the summition is equal " << k << endl;
-		cout << "the multiblication is equal " << m;
+		cout << "the division is equal " << k << endl;
+		cout << "the multiplication is equal " << m<<endl;
+		cout << "the subtraction is equal " << b << endl;
 		return 0;
 }
